@@ -1,0 +1,34 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:talked_to_villager": 4,
+      "minecraft:time_since_rest": 54294,
+      "minecraft:walk_one_cm": 51445,
+      "minecraft:leave_game": 2,
+      "minecraft:damage_dealt": 0,
+      "minecraft:play_time": 54294,
+      "minecraft:jump": 276,
+      "minecraft:time_since_death": 54294,
+      "minecraft:sprint_one_cm": 13565,
+      "minecraft:open_chest": 1,
+      "minecraft:total_world_time": 67802,
+      "minecraft:fly_one_cm": 117162,
+      "minecraft:sneak_time": 466
+    },
+    "minecraft:used": {
+      "minecraft:repeater": 19,
+      "minecraft:flint_and_steel": 1,
+      "minecraft:stripped_oak_log": 16,
+      "minecraft:lodestone": 2,
+      "minecraft:spyglass": 85,
+      "minecraft:oak_pressure_plate": 10,
+      "minecraft:redstone": 4,
+      "minecraft:command_block": 31,
+      "minecraft:light_gray_wool": 19,
+      "minecraft:fire_charge": 2,
+      "minecraft:armor_stand": 6,
+      "minecraft:obsidian": 63
+    }
+  },
+  "DataVersion": 4903
+}
